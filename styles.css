@@ -74,8 +74,9 @@ h1 span, .section-heading h2 { color: transparent; background: var(--gradient-pr
 .section-heading p { max-width: 680px; margin: 1rem auto 0; color: var(--muted); font-size: 1.125rem; line-height: 1.55; }
 .glow-card { border: 1px solid var(--border); border-radius: calc(var(--radius) + 10px); background: var(--card); backdrop-filter: blur(8px); transition: border-color .3s ease, box-shadow .3s ease, transform .3s ease; }
 .glow-card:hover { border-color: var(--primary); box-shadow: var(--shadow-glow); }
-.skill-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-.skill-card { padding: 2rem; }
+.skill-grid { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+.skill-card { flex: 1 1 calc(50% - .75rem); padding: 2rem; }
+.skill-card:last-child { flex-basis: 100%; }
 .card-title { display: flex; align-items: center; gap: .8rem; margin-bottom: 1.5rem; }
 .card-title h3, .project-card h3 { margin: 0; font-size: 1.5rem; }
 .skill-icon, .education-icon { display: grid; flex: 0 0 auto; width: 40px; height: 40px; place-items: center; border-radius: 11px; background: rgba(183,88,255,.15); color: var(--primary); font-family: monospace; font-weight: 700; }
@@ -141,7 +142,9 @@ footer p { margin: 0; }
   .hero { min-height: auto; grid-template-columns: 1fr; gap: 2.5rem; padding-top: 4rem; }
   .hero-image-wrap { min-height: 300px; grid-row: 1; }
   .profile-image { width: min(100%, 320px); }
-  .skill-grid { grid-template-columns: 1fr; }
+  .skill-grid { flex-direction: column; }
+  .skill-card { flex: none; }
+  .skill-card:last-child { flex-basis: auto; }
   .project-grid { grid-template-columns: minmax(0, 440px); justify-content: center; }
   .modal { overflow-y: auto; place-items: start center; }
   .modal-panel { max-height: none; overflow: visible; margin-block: .75rem; }
