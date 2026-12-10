@@ -93,7 +93,7 @@ h1 span, .section-heading h2 { color: transparent; background: var(--gradient-pr
 .timeline-card h3 { margin: 0; font-size: 1.5rem; }
 .subtitle { margin: .3rem 0 1rem; color: var(--muted); font-size: .875rem; }
 .timeline-card > p:last-child, .project-card > p { margin: 0; color: rgba(248,247,251,.83); line-height: 1.65; }
-.source-link { color: var(--primary-glow); font-weight: 600; text-decoration: underline; text-decoration-color: rgba(224,136,255,.4); text-underline-offset: 3px; transition: color .2s ease; }
+.source-link { color: var(--primary-glow); font-weight: 600; transition: color .2s ease; }
 .source-link:hover { color: var(--primary); }
 
 .project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
